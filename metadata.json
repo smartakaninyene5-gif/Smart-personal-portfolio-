@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio - Akaninyene Smart",
+  "description": "Premium personal portfolio website for Akaninyene Smart, Full-Stack and AI Automation Developer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
